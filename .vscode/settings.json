@@ -2,7 +2,6 @@
   "cSpell.words": [
     "Jolie"
   ],
-  "task.allowAutomaticTasks": true,
   "debug.openDebug": "neverOpen",
   "terminal.integrated.inheritEnv": false,
   "tasks": {
@@ -10,5 +9,6 @@
     "type": "shell",
     "command": "npm run lint",
     "runOn": "folderOpen"
-  }
+  },
+  "task.allowAutomaticTasks": true
 }
